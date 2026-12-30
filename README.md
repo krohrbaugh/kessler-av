@@ -1,5 +1,8 @@
 # kessler-av
 
+> [!CAUTION]
+> This repository has been archived, and is no longer maintained.
+
 Python library for controlling a [Kramer][kramer] media switch that uses
 [Protocol 2000][p2000] over a TCP connection.
 
